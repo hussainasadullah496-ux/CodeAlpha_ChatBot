@@ -1,4 +1,3 @@
-# CodeAlpha_ChatBot
 # SoftBot 🤖
 
 SoftBot is a lightweight, rule-based chatbot written in Python. It runs directly in your terminal and offers a variety of features including basic conversation, utilities, and entertainment options.
